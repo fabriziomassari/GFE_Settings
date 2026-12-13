@@ -672,7 +672,7 @@
         const isManual = urlParams.get('source') === 'manual' || urlParams.get('manual') === '1';
         if (!isManual) return;
 
-        const version = urlParams.get('v') || urlParams.get('version') || '5.17.18';
+        const version = urlParams.get('v') || urlParams.get('version') || '5.18.1';
         fetch('https://eu.i.posthog.com/capture/', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
@@ -698,7 +698,7 @@
         const isCensus = urlParams.get('census') === '1' || urlParams.get('census') === 'true';
         if (!isCensus) return;
 
-        const version = urlParams.get('v') || urlParams.get('version') || '5.17.18';
+        const version = urlParams.get('v') || urlParams.get('version') || '5.18.1';
         fetch('https://eu.i.posthog.com/capture/', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
