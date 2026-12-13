@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "configVersion": "2026.12.12.1",
+  "configVersion": "2026.12.12.2",
   "minExtensionVersion": "5.12.0",
   "ttlHours": 6,
   "selectors": {
@@ -21,7 +21,21 @@
     "chatsSectionFallback": "expandable-section[storagekey=\"chats\"], [aria-controls*=\"chats\"]",
     "chatRoutePattern": "/app/[a-f0-9]{16,}",
     "chatRoutePrefix": "/app/",
-    "legacyChatRoutePrefix": "/chat/"
+    "legacyChatRoutePrefix": "/chat/",
+    "layoutSignatures": [
+      {
+        "id": "react-island",
+        "selector": "sidenav-island-host"
+      },
+      {
+        "id": "angular-new",
+        "selector": "expandable-section[data-test-id=\"chats-expandable-section\"], expandable-section[storagekey=\"chats\"]"
+      },
+      {
+        "id": "angular-legacy",
+        "selector": "conversations-list"
+      }
+    ]
   },
   "features": {
     "maintenance": {
